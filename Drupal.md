@@ -4,6 +4,8 @@ Drupal is the service that OSU uses for editing websites. With it's built in sty
 ### Drupal Navigation
 To log into drupal and gain access to the editing features, go to https://impactstudio.oregonstate.edu/login and enter your OSU credentials (after being given access). This will bring you to the Dashboard page, which shows the pages you have created, which is most likely empty for the first time. Clicking on the home button in the top left hand corner (black header) brings you back to the site's homepage where you will now have the editor features.
 
+![](/docs/drupal_header.png)
+
 * Clicking Content brings you to all the pages of the website
 * Dashboard brings you to your pages
 * Clicking the Edit tab on a page brings you to the page's editor
