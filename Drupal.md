@@ -24,7 +24,7 @@ This view lets you edit text similar to Word and import images from Drupal, howe
 
 ![](https://github.com/evanmhm/ImpactStudioRedesign/blob/master/docs/paragraph_plaintext.png)
 
-This is where you can paste in code from the repository, which is edited in the text editor of your choice (I use GitHub's Atom editor because its simple and has GitHub integration). My workflow usually goes as so:
+This is where you can paste in code from the repository, which is edited in the text editor of your choice (I use GitHub's Atom editor because it's simple and has GitHub integration). My workflow usually goes as so:
 
 * Make a change in my text editor
 * Click the Edit tab
@@ -56,7 +56,7 @@ While attributes like height and width can be changed through css selections lik
 
 I have also included a (somewhat hacky) javascript snippet on some pages that removes the img element from the default Drupal parent divs, which may be useful in some scenarios to avoid weird styling errors from Drupal.
 ```
-$(!select image!).each(function(){
+$(!select image class!).each(function(){
 	var parent = $(this).closest(!select desired parent!);
 	parent.append($(this));
 });
