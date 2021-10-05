@@ -1,0 +1,7 @@
+# Innovators Export Tool
+The innovators page uses Javascript to console.log all of the information for the innovators on the page in a format ready for Excel. This information is printed to the developer console which is found slightly differently on different systems and browsers. On Windows, most browsers will open their developer menu using F12, and on Mac usually Cmd+Option+I brings up the window. [This page](https://balsamiq.com/support/faqs/browserconsole/) has more information on how to access the developer menus on different platforms and browsers.
+
+Once you have the developer options open, you will need to locate or open the Console to find the information. There are instructions on how to locate the console on the previously mentioned page. Sometimes you may have to hit Esc to hide/show the console. Once you have this open, you should see the long list of innovator information which has been printed into the console. Copy all of the text and paste it into Excel. This should separate the columns and rows correctly.
+
+### Troubleshoot Excel
+If the pasted data shows up only in one column, go to the Data options tab in Excel (with the column selected) and select "Text to Columns" and select Tab as your delimiter (what separates each column in the rows).
