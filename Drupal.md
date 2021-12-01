@@ -54,7 +54,7 @@ While attributes like height and width can be changed through css selections lik
 
 > [[..."attributes":{"height":2743,"width":4410,"**class**":"media-element file-default **my-special-class**","**id**":"**my-special-id**","data-delta":"11"}}]]
 
-I have also included a (somewhat hacky) javascript snippet on some pages that removes the img element from the default Drupal parent divs, which may be useful in some scenarios to avoid weird styling errors from Drupal.
+I have also included a (somewhat hacky) javascript snippet on some pages that removes the img element from the default Drupal parent divs, which may be useful in some scenarios to avoid weird styling errors from Drupal. For example, on the home page there's an image gallery that uses this script to simplify styling and remove invisible padding from the automatic Drupal elements.
 ```
 $(!select image class!).each(function(){
 	var parent = $(this).closest(!select desired parent!);
@@ -66,9 +66,9 @@ $("!parent! > .media").remove();
 
 ### Tips/notes
 
-* Additional margin can be added to most paragraph types below the text editor
+* Additional margin can be added to most paragraph types below the text editor (use this to align custom content with Drupal rich text editor content)
 * Parallax image sections can be created with the "1 column background image" paragraph type with the option for Parallax selected in options below text editor
-* I sometimes use the Body section (content is put before all paragraphs) to paste in invisible styling rules or javascript for the whole page. Especially useful in some pages like Portfolio to avoid redundancy and errors.
-* Sometimes it can be hard to wrestle with the premade Drupal styling, but try to keep font types and colors consistent with OSU's design
+* I sometimes use the Body section (content is put before all paragraphs) to paste in css styling rules or javascript for the whole page. Especially useful in some pages like Portfolio to avoid redundancy and copy paste errors.
+* Sometimes it can be hard to wrestle with the pre-made Drupal styling, but try to keep font types and colors consistent with OSU's design. Most common text elements already have Drupal styling (like h3 which is the orange block text)
 
 
